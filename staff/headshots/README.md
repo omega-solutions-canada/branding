@@ -7,6 +7,8 @@ This folder contains approved staff headshots for Omega Solutions' public brandi
 | Staff member | Image | Public URL |
 |---|---|---|
 | Josiah Ledua | `Josiah-Ledua.jpg` | `https://raw.githubusercontent.com/omega-solutions-canada/branding/main/staff/headshots/Josiah-Ledua.jpg` |
+| Samer Shehadeh | `Samer-Shehadeh.png` | `https://raw.githubusercontent.com/omega-solutions-canada/branding/main/staff/headshots/Samer-Shehadeh.png` |
+| Rehman Aktar | `Rehman-Aktar.png` | `https://raw.githubusercontent.com/omega-solutions-canada/branding/main/staff/headshots/Rehman-Aktar.png` |
 
 Use the public URL when embedding a headshot in a website or email signature.
 
